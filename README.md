@@ -1,6 +1,33 @@
-# An-lisis-de-rentabilidad-de-servicios-de-telefon-a
-Estudio acerca de los servicios ofrecidos por una empresa de telefonía donde el objetivo era caber cual servicio era mas rentable
+# 📞 Análisis de Rentabilidad: Megaline Telecom 
+![Analysis](https://img.shields.io/badge/Business_Intelligence-Data_Analysis-orange?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-Se realizo un Analisis exploratorio, luego se corrigieron la columnas que se debian corregir. se realizo un analisis general de el uso de los servicios por parte de los clientes de la empresa telefonica. Se obtuvo lo que usaban en promedio los usuarios y cuanto era lo que pagaban. finalmente se analizó la rentabilidad
+## 📋 Resumen del Proyecto
+El departamento comercial de **Megaline**, un operador de telecomunicaciones, busca ajustar su presupuesto de publicidad basándose en el comportamiento de los clientes. Este análisis compara dos planes de tarifas principales: **Surf** y **Ultimate**, para determinar cuál de ellos genera más ingresos.
 
-Durante el analisis se explico atravez de diagramas de barras, diagramas de caja y bigotes y en el analisis estadistico se uso las pruebas ttest_ind.
+El objetivo principal es validar si la diferencia de ingresos es estadística significativa o fruto del azar, permitiendo a la empresa optimizar sus estrategias de marketing.
+
+---
+
+## 🎯 Objetivos Principales
+* **Limpieza de Datos:** Procesamiento de datos de llamadas, SMS y consumo de datos (MB).
+* **Análisis de Comportamiento:** Estudiar cuántos minutos, mensajes y gigabytes consumen los usuarios de cada plan al mes.
+* **Pruebas de Hipótesis (A/B Testing):**
+    1. El ingreso promedio de los usuarios de las tarifas Ultimate y Surf difiere.
+    2. El ingreso promedio de los usuarios de la zona NY-NJ es diferente al de otras regiones.
+
+---
+
+## 📊 Visualizaciones e Insights
+
+### Descubrimientos Clave:
+* **Consumo de Datos:** Los usuarios del plan Surf suelen exceder su límite con frecuencia, generando ingresos adicionales por cargos extra.
+* **Rentabilidad:** Aunque el plan Ultimate es más caro, el plan Surf puede resultar más lucrativo por los recargos individuales si el usuario no controla su consumo.
+
+---
+
+## 🛠️ Herramientas Utilizadas
+* **Pandas:** Estructuración y limpieza de datasets.
+* **Matplotlib / Seaborn:** Visualización de distribuciones y outliers.
+* **Scipy.stats:** Ejecución de pruebas T de Student para validación de hipótesis.
+
