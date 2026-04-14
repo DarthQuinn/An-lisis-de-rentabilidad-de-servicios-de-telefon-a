@@ -19,6 +19,8 @@ El objetivo principal es validar si la diferencia de ingresos es estadística si
 ---
 
 ## 📊 Visualizaciones e Insights
+<img width="831" height="492" alt="image" src="https://github.com/user-attachments/assets/3d511f44-e3a6-4e64-b935-35fb7858eb71" />
+
 
 ### Descubrimientos Clave:
 * **Consumo de Datos:** Los usuarios del plan Surf suelen exceder su límite con frecuencia, generando ingresos adicionales por cargos extra.
